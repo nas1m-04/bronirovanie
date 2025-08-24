@@ -2,7 +2,7 @@ import smtplib
 
 def test_smtp_connection():
     try:
-        print("Testing SMTP connection...")
+        print("Санҷидани пайвастшавии SMTP...")
         
         smtp_server = "smtp.gmail.com"
         smtp_port = 587
@@ -14,11 +14,11 @@ def test_smtp_connection():
             server.starttls()
             server.ehlo()
             server.login(smtp_username, smtp_password)
-            print("✅ SMTP connection successful!")
+            print("✅ Пайвастшавии SMTP муваффақ!")
             return True
             
     except Exception as e:
-        print(f"❌ SMTP error: {e}")
+        print(f"❌ Хатои SMTP: {e}")
         return False
 
 test_smtp_connection()

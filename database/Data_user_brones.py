@@ -25,18 +25,13 @@ db.cursor().execute("""CREATE TABLE IF NOT EXISTS users (
 )
 """)
 
-# Добавляем тестовых пользователей
+# Истифодабарандагони намунаро илова мекунем
 users = [
     ("Матробиён Насим", "matorbiyon@gmail.com", "+992 501602604"),
     ("Одинаев Расул", "odinaev@gmail.com", "+992 935329897"),
     ("Гулбоев Бахтиёт", "gulboev@gmail.com", "+992 9501916001")
 ]
 db.cursor().executemany("INSERT INTO users (user_name, email, phone) VALUES (?, ?, ?)", users)
-
-
-
-
-
 
 db.commit()
 db.close()
